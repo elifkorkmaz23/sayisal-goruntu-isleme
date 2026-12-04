@@ -1,0 +1,55 @@
+{
+  "dataset": "Fluo-N2DH-GOWT1 training archive",
+  "seed": 29049,
+  "selected_candidate": "A",
+  "validation_mae": 5.6,
+  "validation_rmse": 6.723094525588644,
+  "intensity": {
+    "method": "CLAHE",
+    "clip_limit": 2.0,
+    "tile_grid": [
+      8,
+      8
+    ]
+  },
+  "filter": {
+    "method": "Gaussian",
+    "kernel": [
+      5,
+      5
+    ],
+    "sigma_x": 0
+  },
+  "segmentation": {
+    "method": "Otsu",
+    "foreground": "bright"
+  },
+  "morphology": {
+    "operation": "dilation",
+    "shape": "ellipse",
+    "kernel": [
+      5,
+      5
+    ],
+    "iterations": 1
+  },
+  "counting": {
+    "method": "connected_components",
+    "connectivity": 8,
+    "min_area_px": null,
+    "exclude_background": true
+  },
+  "baseline": {
+    "preprocessing": "none",
+    "threshold": "Otsu",
+    "connectivity": 8,
+    "min_area_px": null
+  },
+  "versions": {
+    "python": "3.13.18",
+    "opencv": "4.14.0",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "pillow": "11.3.0"
+  }
+}
