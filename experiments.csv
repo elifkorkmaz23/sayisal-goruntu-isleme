@@ -1,0 +1,20 @@
+deney_id,yogunluk,filtre,segmentasyon,morfoloji,development_mae,baglanti,aday
+E01,Orijinal,Yok,Otsu,Yok,833.7,8,
+E02,Kontrast germe (%2–%98),Yok,Otsu,Yok,727.9,8,
+E03,"CLAHE (2.0, 8x8)",Yok,Otsu,Yok,628.4,8,
+E04,"CLAHE (2.0, 8x8)",Gaussian 3x3,Otsu,Yok,93.7,8,
+E05,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Yok,39.3,8,
+E06,"CLAHE (2.0, 8x8)",Median 3x3,Otsu,Yok,105.0,8,
+E07,"CLAHE (2.0, 8x8)",Keskinleştirme 3x3,Otsu,Yok,18646.3,8,
+E08,"CLAHE (2.0, 8x8)",Gaussian 5x5,Sabit 40,Yok,47.3,8,
+E09,"CLAHE (2.0, 8x8)",Gaussian 5x5,"Adaptif 35, C=-3",Yok,1025.5,8,
+E10,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Aşındırma 3x3,30.7,8,
+E11,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Aşındırma 5x5,29.1,8,
+E12,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Genişletme 3x3,18.5,8,
+E13,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Genişletme 5x5,6.7,8,A
+E14,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Açma 3x3,18.6,8,
+E15,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Açma 5x5,7.2,8,B
+E16,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Kapama 3x3,31.1,8,
+E17,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Kapama 5x5,17.2,8,
+E18,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Açma sonra kapama 3x3,12.7,8,
+E19,"CLAHE (2.0, 8x8)",Gaussian 5x5,Otsu,Kapama sonra açma 3x3,11.0,8,C

@@ -1,0 +1,4 @@
+aday,MAE,ortalama_ms,RMSE,morfoloji_adimi,yontem,secildi
+A,5.6,20.556577000024845,6.723094525588644,1,Genişletme 5x5,True
+B,10.8,18.933382599925608,11.436782764396638,1,Açma 5x5,False
+C,22.2,24.4441705999634,26.574423794317724,2,Kapama sonra açma 3x3,False
